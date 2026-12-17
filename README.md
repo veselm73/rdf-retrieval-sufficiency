@@ -52,17 +52,6 @@ The predictive performance of RDF-derived features will be compared with retriev
 
 The evaluation will consider discrimination metrics such as AUROC and AUPRC.
 
-## Technologies
-
-- Python
-- RDF and RDFS
-- Turtle
-- SPARQL
-- RDFLib
-- Hugging Face Datasets
-- pandas and NumPy
-- scikit-learn
-- Large language models for semantic concept extraction
 
 ## Repository structure
 
