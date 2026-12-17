@@ -22,9 +22,9 @@ A lightweight, domain-independent RDF vocabulary will be defined manually using 
 
 The initial vocabulary consists of three main classes:
 
-- `Question` — an input question.
-- `SourcePage` — an individual document page.
-- `Concept` — a normalized semantic concept extracted from text.
+- `Question`: an input question.
+- `SourcePage`: an individual document page.
+- `Concept`: a normalized semantic concept extracted from text.
 
 ## Proposed methodology
 
