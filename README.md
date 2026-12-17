@@ -53,7 +53,7 @@ The predictive performance of RDF-derived features will be compared with retriev
 The evaluation will consider discrimination metrics such as AUROC and AUPRC.
 
 
-## Repository structure
+## Planned Repository structure
 
 | Directory | Purpose |
 |---|---|
